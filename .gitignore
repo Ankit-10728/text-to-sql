@@ -4,3 +4,5 @@ __pycache__/
 train.jsonl
 val.jsonl
 predictions.jsonl
+adapter/
+finetuned_predictions.jsonl
